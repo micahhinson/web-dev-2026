@@ -1,0 +1,42 @@
+nav {
+   background-color: #341bf1;
+   padding: 10px;
+}
+
+nav a {
+   color: white;
+   margin-right: 15px;
+   text-decoration: none;
+}
+
+nav a:hover {
+   text-decoration: underline;
+}
+
+.universaltitle { 
+   text-decoration: underline;
+   text-align: center
+}
+
+.homestyle {
+    background-color: rgb(117, 211, 255);
+    color: rgb(0, 0, 0);
+    border: 2px solid rgb(0, 0, 0);
+    margin: 20px;
+    padding-top: 0px;
+    padding-left: 10;
+}
+
+.aboutstyle {
+    background-color: rgb(238, 238, 238);
+    color: rgb(0, 0, 0);
+    margin: 0px;
+    padding: 0px;
+    padding-left: 20;
+}
+
+.contactstyle {
+    color: rgb(0, 0, 0);
+    display: inline-flex; 
+    padding-left: 20px;
+}
