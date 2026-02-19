@@ -1,34 +1,44 @@
 <html>
-
+<!--
+REFLECTION:
+1. What was easier about using Tailwind compared to writing custom CSS? 
+All the predefined classes saved me a lot of time.
+2. What was more challenging? 
+Responsive design. I'd really appreciate more help with this. For example, unless I specified all lg,md,sm, the sm would get used when the screen is large.
+3. When would you choose Tailwind over traditional CSS in a real project? 
+I don't think I'd ever use traditional CSS over Tailwind now... It just seems to be much more straight forward.
+-->
    <head>
       <title>Creatio Capstone Archive</title>
-      <script src="https://cdn.tailwind.com"></script>
-      <link rel="stylesheet" href="styles.css">
+      <script src="https://cdn.tailwindcss.com"></script>
+      <!--link rel="stylesheet" href="styles.css"-->
    </head>
 
    <body>
+      <div class="bg-blue-800 text-white p-2 m-2">
       <nav>
-         <a href="index.html">Home</a>
-         <a href="about.html">About</a>
-         <a href="contact.html">Contact</a>
+         <a class="p-2" href="index.html">Home</a>
+         <a class="p-2" href="about.html">About</a>
+         <a class="p-2" href="contact.html">Contact</a>
       </nav>
+      </div>
 
       <section>
-         <h1>Title</h1>
-         <div>
+         <h1 class="lg:text-4xl md:text-4xl sm:text-2xl font-bold px-2 text-black leading-relaxed">Title</h1>
+         <div class="px-3 py-5 leading-tight">
             Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tempora soluta iste vero magni illum reprehenderit fuga. Sequi ut recusandae omnis modi nostrum eos exercitationem. Praesentium ratione sunt soluta sit tempore?
          </div>
       </section>
-      <h1 class="universaltitle"> Welcome to the Creatio 
+      <h1 class="lg:text-4xl md:text-4xl sm:text-2xl font-bold text-black text-center underline"> Welcome to the Creatio 
          Archive</h1>
-      <div class="homestyle">
+      <div class="bg-cyan-500 m-5 border-2 border-black p-3">
          <p>This is the home page for a capstone idea 
             that I am currently working on. It will 
             be interesting to see what all I can build
             within this class.</p>
-         <p>What content might I decide to include 
+         <p class="my-3">What content might I decide to include 
             here?</p>
-            <ul>
+            <ul class="list-disc px-9">
                <li>Capstone Thumbnail cards</li>
                <li>Title</li>
                <li>Description of project/story/

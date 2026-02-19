@@ -2,37 +2,31 @@
 
    <head>
       <title>Creatio Capstone Archive</title>
-      <link rel="stylesheet" href="styles.css">
+      <script src="https://cdn.tailwindcss.com"></script>
+      <!--link rel="stylesheet" href="styles.css"-->
    </head>
 
    <body>
+      <div class="bg-blue-800 text-white p-2 m-2">
       <nav>
-         <a href="index.html">Home</a>
-         <a href="about.html">About</a>
-         <a href="contact.html">Contact</a>
+         <a class="p-2" href="index.html">Home</a>
+         <a class="p-2" href="about.html">About</a>
+         <a class="p-2" href="contact.html">Contact</a>
       </nav>
+      </div>
 
-      <h1 class="universaltitle"> Contact Me </h1>
+       <h1 class="text-4xl lg:text-2xl font-bold px-2 text-black leading-relaxed text-center underline">Contact Me</h1>
 
-      <div style="margin-left: 130;">
-         <div class="contactstyle">
-            <div style="width: 100px;"><b>Email:</b></div>
-            <div >johndoe@email.com</div>
+      <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
+         <div class="flex lg:justify-end sm:justify-center md:justify-end px-10"><b>Email:</b></div>
+         <div class="flex lg:justify-start md:justify-start sm:justify-center">johndoe@email.com</div>
+
+         <div class="flex lg:justify-end sm:justify-center md:justify-end px-10"><b>Phone #:</b></div>
+         <div class="flex lg:justify-start md:justify-start sm:justify-center">XXX-XXX-XXXX</div>
+
+         <div class="flex lg:justify-end sm:justify-center md:justify-end px-10"><b>Linkedin:</b>
          </div>
-
-            <p></p>
-
-         <div class="contactstyle">
-            <div style="width: 100px;"><b>Phone #:</b></div>
-            <div >XXX-XXX-XXXX</div>
-         </div>
-
-            <p></p>
-
-         <div class="contactstyle">
-            <div style="width: 100px;"><b>Linkedin:</b></div>
-            <div >John Doe</div>
-         </div>
+         <div class="flex lg:justify-start md:justify-start sm:justify-center">John Doe</div>
       </div>
    </body>
 
